@@ -4,7 +4,7 @@ name: Vendor David Madore cubic DVD source
 # commits do not retrigger it. Re-running manually is safe once imported.
 on:
   push:
-    branches: [main]
+    branches: [resolution]
     paths:
       - .github/workflows/vendor-madore-source.yml
   workflow_dispatch:

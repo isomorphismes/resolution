@@ -2,7 +2,7 @@ name: Render David Madore original E6 POV-Ray movie
 
 on:
   push:
-    branches: [main]
+    branches: [resolution]
     paths:
       - .github/workflows/madore-e6-povray.yml
       - scripts/render-madore-e6-povray.sh

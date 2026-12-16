@@ -2,7 +2,7 @@ name: Verify and publish Madore 54-film polynomial atlas
 
 on:
   push:
-    branches: [main]
+    branches: [resolution]
     paths:
       - .github/workflows/catalog-madore-cubic.yml
       - scripts/catalog-madore-cubic.py

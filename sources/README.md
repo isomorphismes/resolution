@@ -12,9 +12,9 @@ Repository:
 
 Relevant files:
 
-- [`01-basic-constructions.md`](https://github.com/walnut-burgundy/Eisenbud-Harris/blob/main/books/eisenbud-commutative-algebra/notes/01-basic-constructions.md)
-- [`03-grobner-bases-and-differentials.md`](https://github.com/walnut-burgundy/Eisenbud-Harris/blob/main/books/eisenbud-commutative-algebra/notes/03-grobner-bases-and-differentials.md)
-- [`05-worked-examples.md`](https://github.com/walnut-burgundy/Eisenbud-Harris/blob/main/books/eisenbud-commutative-algebra/notes/05-worked-examples.md)
+- [`01-basic-constructions.md`](https://github.com/walnut-burgundy/Eisenbud-Harris/blob/Eisenbud-Harris/books/eisenbud-commutative-algebra/notes/01-basic-constructions.md)
+- [`03-grobner-bases-and-differentials.md`](https://github.com/walnut-burgundy/Eisenbud-Harris/blob/Eisenbud-Harris/books/eisenbud-commutative-algebra/notes/03-grobner-bases-and-differentials.md)
+- [`05-worked-examples.md`](https://github.com/walnut-burgundy/Eisenbud-Harris/blob/Eisenbud-Harris/books/eisenbud-commutative-algebra/notes/05-worked-examples.md)
 
 Material adapted into this repository:
 
@@ -37,15 +37,15 @@ Primary book:
 
 Repository:
 
-- https://github.com/walnut-burgundy/alphabet-of-mathematics/tree/master/research/Miles%20Reid
+- https://github.com/walnut-burgundy/alphabet-of-mathematics/tree/alphabet-of-mathematics/research/Miles%20Reid
 
 Relevant files:
 
-- [`README.md`](https://github.com/walnut-burgundy/alphabet-of-mathematics/blob/master/research/Miles%20Reid/README.md)
-- [`Undergraduate Algebraic Geometry.md`](https://github.com/walnut-burgundy/alphabet-of-mathematics/blob/master/research/Miles%20Reid/books/Undergraduate%20Algebraic%20Geometry.md)
-- [`Chapters on Algebraic Surfaces.md`](https://github.com/walnut-burgundy/alphabet-of-mathematics/blob/master/research/Miles%20Reid/books/Chapters%20on%20Algebraic%20Surfaces.md)
-- [`McKay-correspondence.md`](https://github.com/walnut-burgundy/alphabet-of-mathematics/blob/master/research/Miles%20Reid/topics/McKay-correspondence.md)
-- [`threefolds-and-singularities.md`](https://github.com/walnut-burgundy/alphabet-of-mathematics/blob/master/research/Miles%20Reid/topics/threefolds-and-singularities.md)
+- [`README.md`](https://github.com/walnut-burgundy/alphabet-of-mathematics/blob/alphabet-of-mathematics/research/Miles%20Reid/README.md)
+- [`Undergraduate Algebraic Geometry.md`](https://github.com/walnut-burgundy/alphabet-of-mathematics/blob/alphabet-of-mathematics/research/Miles%20Reid/books/Undergraduate%20Algebraic%20Geometry.md)
+- [`Chapters on Algebraic Surfaces.md`](https://github.com/walnut-burgundy/alphabet-of-mathematics/blob/alphabet-of-mathematics/research/Miles%20Reid/books/Chapters%20on%20Algebraic%20Surfaces.md)
+- [`McKay-correspondence.md`](https://github.com/walnut-burgundy/alphabet-of-mathematics/blob/alphabet-of-mathematics/research/Miles%20Reid/topics/McKay-correspondence.md)
+- [`threefolds-and-singularities.md`](https://github.com/walnut-burgundy/alphabet-of-mathematics/blob/alphabet-of-mathematics/research/Miles%20Reid/topics/threefolds-and-singularities.md)
 
 Material adapted here:
 
